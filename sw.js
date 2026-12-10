@@ -1,6 +1,6 @@
 /* Service worker: la app abre sin internet y se actualiza sola cuando hay red. */
 
-const VERSION = 'agenda-tribu-v2.0.0';
+const VERSION = 'agenda-tribu-v2.2.0';
 const SHELL = [
   './',
   './index.html',

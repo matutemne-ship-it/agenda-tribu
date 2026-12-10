@@ -24,7 +24,7 @@ import {
 } from './lib/sync.js';
 import { EVENTOS_INICIALES } from './datos-iniciales.js';
 
-const VERSION = '2.0.0';
+const VERSION = '2.2.0';
 const CLAVE_SEMILLA = 'agenda-tribu:datos-v2';
 
 const S = {
